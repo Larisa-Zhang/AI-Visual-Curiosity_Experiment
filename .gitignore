@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pth
+*.csv
+
+# Node/Vite
+node_modules/
+dist/
+
+# Generated data
+screenshots/
+public/
+memory_test_results.csv
+record.csv
+
+# Environment
+.venv/
+.env
